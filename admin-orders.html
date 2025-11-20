@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Orders | E-Com Shoes</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .admin-section { margin: 32px auto; max-width: 950px; background: linear-gradient(120deg,#e0e7ff 60%,#c7ffd8 100%); padding: 32px 24px 24px 24px; border-radius: 18px; box-shadow: 0 6px 32px rgba(0,123,255,0.10); }
+    .admin-section h2 { color: #fff; letter-spacing: 1px; margin-bottom: 18px; display: flex; align-items: center; gap: 12px; }
+    .admin-section h2 svg { vertical-align: middle; }
+    table { width: 100%; border-collapse: separate; border-spacing: 0 10px; margin-bottom: 24px; }
+    th, td { padding: 12px 10px; text-align: left; background: #fff; border: none; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+    th { background: #fff; color: #fff; font-weight: 700; letter-spacing: 0.5px; box-shadow: none; }
+    tr td.status-delivered { color: #ff8800; font-weight: 700; }
+    tr td.status-pending { color: #ff8800; font-weight: 700; }
+    tr td.status-cancelled { color: #ff8800; font-weight: 700; }
+    .btn { background: linear-gradient(90deg,#fff 60%,#fff 100%); color: #fff; border: none; padding: 8px 18px; border-radius: 6px; cursor: pointer; font-weight: 600; letter-spacing: 0.5px; box-shadow: 0 2px 8px rgba(0,123,255,0.10); transition: background 0.2s; }
+    .btn:hover { background: linear-gradient(90deg,#fff 60%,#fff 100%); }
+    @media (max-width: 768px) { .admin-section { padding: 12px; } th, td { font-size: 0.98em; } }
+  </style>
+</head>
+<body>
+  <header class="admin-nav">
+    <nav>
+      <ul>
+        <li><a href="admin-dashboard.html">Dashboard</a></li>
+        <li><a href="admin-products.html">Products</a></li>
+        <li><a href="admin-orders.html" class="active">Orders</a></li>
+        <li><a href="admin-users.html">Users</a></li>
+        <li><a href="index.html">Main Site</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="admin-section">
+    <h2><svg width="32" height="32" fill="#007bff" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10A10.011 10.011 0 0 0 12 2zm0 18a8 8 0 1 1 8-8a8.009 8.009 0 0 1-8 8zm1-13h-2v6l5.25 3.15l1-1.65l-4.25-2.5z"/></svg> View Orders</h2>
+    <table>
+      <tr><th>Order #</th><th>User</th><th>Date</th><th>Status</th><th>Total</th><th>Actions</th></tr>
+      <tr>
+        <td>1001</td>
+  <td><img src="./assets/images/NIKE+AIR+MAX+PLUS.avif" alt="Nike Air Max" style="width:32px;height:32px;border-radius:10px;object-fit:contain;background:#f4f8fb;margin-right:8px;"> user@example.com</td>
+        <td>2025-09-01</td>
+        <td class="status-delivered">Delivered</td>
+        <td>₹2,499</td>
+        <td><button class="btn">View</button></td>
+      </tr>
+      <tr>
+        <td>1002</td>
+  <td><img src="./assets/images/ultraboost.jpg" alt="Adidas Ultraboost" style="width:32px;height:32px;border-radius:10px;object-fit:contain;background:#f4f8fb;margin-right:8px;"> jane.doe@gmail.com</td>
+        <td>2025-09-02</td>
+        <td class="status-pending">Pending</td>
+        <td>₹7,299</td>
+        <td><button class="btn">View</button></td>
+      </tr>
+      <tr>
+        <td>1003</td>
+  <td><img src="./assets/images/puma.jpg" alt="Puma Classic" style="width:32px;height:32px;border-radius:10px;object-fit:contain;background:#f4f8fb;margin-right:8px;"> rohan.singh@gmail.com</td>
+        <td>2025-09-03</td>
+        <td class="status-cancelled">Cancelled</td>
+        <td>₹4,199</td>
+        <td><button class="btn">View</button></td>
+      </tr>
+      <tr>
+        <td>1004</td>
+  <td><img src="./assets/images/reebok-runner-4.0-running-shoes.webp" alt="Reebok Runner" style="width:32px;height:32px;border-radius:10px;object-fit:contain;background:#f4f8fb;margin-right:8px;"> priya.kumar@gmail.com</td>
+        <td>2025-09-04</td>
+        <td class="status-delivered">Delivered</td>
+        <td>₹3,999</td>
+        <td><button class="btn">View</button></td>
+      </tr>
+    </table>
+  </main>
+</body>
+</html>

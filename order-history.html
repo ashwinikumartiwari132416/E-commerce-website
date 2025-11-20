@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order History | E-Com Shoes</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Order History</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="cart.html">Cart</a></li>
+          <li><a href="profile.html">Profile</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section style="max-width:700px;margin:40px auto;background:linear-gradient(135deg,#e0e7ff 60%,#5d73c4 100%);padding:32px 28px 24px 28px;border-radius:18px;box-shadow:0 6px 32px rgba(0,123,255,0.10);">
+      <h2 style="text-align:center;color:#007bff;margin-bottom:24px;letter-spacing:1px;">Order History</h2>
+      <div id="user-welcome" style="text-align:center;font-size:1.1em;font-weight:600;margin-bottom:18px;color:#ff007b;"></div>
+      <table style="width:100%;margin-bottom:20px;border-collapse:separate;border-spacing:0 10px;">
+        <tr style="background:#007bff;color:#fff;font-weight:700;letter-spacing:0.5px;">
+          <th style="border-radius:8px 0 0 8px;">Order #</th><th>Date</th><th>Status</th><th>Total</th>
+        </tr>
+        <tr style="background:#357299;box-shadow:0 2px 8px rgba(0,0,0,0.04);border-radius:8px;">
+          <td>1001</td><td>2025-09-01</td><td style="color:#2239bb;font-weight:700;">Delivered</td><td>₹2,499</td>
+        </tr>
+        <tr style="background:#5483a1;box-shadow:0 2px 8px rgba(0,0,0,0.04);border-radius:8px;">
+          <td>1002</td><td>2025-09-10</td><td style="color:#3300ff;font-weight:700;">Pending</td><td>₹5,499</td>
+        </tr>
+        <tr style="background:#7592ad;box-shadow:0 2px 8px rgba(0,0,0,0.04);border-radius:8px;">
+          <td>1003</td><td>2025-09-15</td><td style="color:#222cbb;font-weight:700;">Delivered</td><td>₹7,299</td>
+        </tr>
+      </table>
+    </section>
+  </main>
+  <script>
+    // Show welcome if user is kumar ps 444
+    const params = new URLSearchParams(window.location.search);
+    if(params.get('user') === 'kumarps444') {
+      document.getElementById('user-welcome').textContent = 'Welcome, kumar ps 444! Here are your recent orders:';
+    }
+  </script>
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Red store  Shoes. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

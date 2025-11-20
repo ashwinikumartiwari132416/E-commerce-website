@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Register | E-Com Shoes</title>
+	<link rel="stylesheet" href="assets/css/style.css">
+	<style>
+		.register-section { max-width:400px; margin:40px auto; background:linear-gradient(135deg,#ffe0e7 60%,#e0ffd8 100%); padding:32px 28px 24px 28px; border-radius:18px; box-shadow:0 6px 32px rgba(255,0,123,0.10); }
+		.register-section h2 { text-align:center; color:#6ed4d4; margin-bottom:24px; letter-spacing:1px; }
+		.register-section label { color:#333; font-weight:600; }
+		.register-section input { width:100%; padding:10px 12px; margin:8px 0 18px 0; border-radius:6px; border:1.5px solid #b3b3b3; font-size:1em; outline:none; transition:border 0.2s; }
+		.register-section input:focus { border:1.5px solid #44afc2; }
+		.register-section button { width:100%; background:linear-gradient(90deg,#1a95aa 60%,#348ebf 100%); color:#fff; padding:12px 0; border:none; border-radius:6px; font-size:1.1em; font-weight:700; letter-spacing:1px; box-shadow:0 2px 8px rgba(13, 160, 194, 0.1); margin-top:8px; cursor:pointer; transition:background 0.2s; }
+		.register-section button:hover { background:linear-gradient(90deg,#2790af 60%,#3b8894 100%); }
+		.register-section p { text-align:center; margin-top:18px; }
+		.register-section a { color:#2e7195; font-weight:600; }
+	</style>
+</head>
+<body>
+	<header>
+		<div class="container">
+			<h1>Register</h1>
+			<nav>
+				<ul>
+					<li><a href="index.html">Home</a></li>
+					<li><a href="shop.html">Shop</a></li>
+					<li><a href="about.html">About</a></li>
+					<li><a href="contact.html">Contact</a></li>
+					<li><a href="cart.html">Cart</a></li>
+					<li><a href="login.html">Login</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+	<main class="container">
+		<section class="register-section">
+			<h2>Create an Account</h2>
+			<form onsubmit="registerUser(event)">
+				<label for="name">Name:</label><br>
+				<input type="text" id="name" name="name" required><br>
+				<label for="email">Email:</label><br>
+				<input type="email" id="email" name="email" required><br>
+				<label for="password">Password:</label><br>
+				<input type="password" id="password" name="password" required><br>
+				<button type="submit">Register</button>
+			</form>
+			<p>Already have an account? <a href="login.html">Login</a></p>
+			<p id="register-message" style="color:green;font-weight:600;"></p>
+		</section>
+	</main>
+	<footer>
+		<div class="container">
+			<p>&copy; 2025 E-Com Shoes. All rights reserved.</p>
+		</div>
+	</footer>
+	<script>
+		function registerUser(e) {
+			e.preventDefault();
+			document.getElementById('register-message').textContent = 'Registration successful! (Demo only)';
+			setTimeout(function(){ window.location.href = 'login.html'; }, 1500);
+		}
+	</script>
+</body>
+</html>

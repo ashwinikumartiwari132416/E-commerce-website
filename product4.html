@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reebok Runner | E-Com Shoes</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .product-detail { display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start; margin-top: 32px; }
+    .product-detail img { border-radius: 12px; width: 340px; max-width: 100%; box-shadow: 0 4px 16px rgba(0,0,0,0.10); }
+    .product-info { flex: 1; }
+    .product-info h2 { margin-bottom: 12px; }
+    .product-info p { margin-bottom: 16px; }
+    @media (max-width: 768px) { .product-detail { flex-direction: column; align-items: center; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Reebok Runner</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="cart.html">Cart</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="product-detail">
+  <img src="./assets/images/reebok-runner-4.0-running-shoes.webp" alt="Reebok Runner" style="border-radius:12px;width:340px;max-width:100%;box-shadow:0 4px 16px rgba(0,0,0,0.10);">
+      <div class="product-info">
+        <h2>Reebok Runner</h2>
+        <p><strong>Price:</strong> ₹3,999</p>
+        <p>Run faster and farther with Reebok Runner. Engineered for performance and comfort, ideal for athletes and fitness lovers.</p>
+        <button class="btn">Add to Cart</button>
+        <button class="btn">Add to Wishlist</button>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Red store Shoes. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
